@@ -1,0 +1,26 @@
+# Python / 環境
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 權重（太大，見 weights/README.md）
+weights/*.pth
+
+# 資料與實驗暫存（RSNA 影像不可轉發）
+data/test*.csv
+data/*_part*.csv
+data/*_cases.csv
+store/
+work*/
+results_*/
+tests/synthetic/
+tests/work*/
+tests/results*/
+tests/w_*/
+tests/r_*/
+
+# 系統
+.DS_Store
+Thumbs.db
