@@ -1,0 +1,24 @@
+{
+  "_comment": "所有實驗參數集中在這裡；每次執行會把此檔複製到 work/ 底下留存。",
+  "seed": 2026,
+  "model_input_size": 512,
+  "lr_sizes": [256, 128, 64],
+  "downsample_interpolation": "area",
+  "methods": ["none", "bicubic", "realesrgan", "realesrnet"],
+  "sr_weights_dir": "weights",
+  "sr_tile": 256,
+  "crop": true,
+  "crop_on": "hr",
+  "histogram_matching": true,
+  "bone_age_model": {
+    "repo": "ianpan/bone-age",
+    "revision": "2ab81275b84e9f518f04584177221a1d8c1dc1a5",
+    "members": "ensemble"
+  },
+  "crop_model": {
+    "repo": "ianpan/bone-age-crop",
+    "revision": "43c044ed192d1f952af1ae34f57ab881edd5dd9d"
+  },
+  "clinically_significant_error_months": 12,
+  "bootstrap_iterations": 5000
+}

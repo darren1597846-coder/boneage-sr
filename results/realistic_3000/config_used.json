@@ -1,0 +1,38 @@
+{
+  "_comment": "選做第二輪：真實劣化（下採樣後加高斯雜訊 sigma=2、JPEG 品質 75）",
+  "seed": 2026,
+  "model_input_size": 512,
+  "lr_sizes": [
+    256,
+    128,
+    64
+  ],
+  "downsample_interpolation": "area",
+  "methods": [
+    "none",
+    "bicubic",
+    "realesrnet_ft",
+    "realesrnet",
+    "realesrgan"
+  ],
+  "sr_weights_dir": "weights",
+  "sr_tile": 256,
+  "crop": true,
+  "crop_on": "hr",
+  "histogram_matching": true,
+  "bone_age_model": {
+    "repo": "ianpan/bone-age",
+    "revision": "2ab81275b84e9f518f04584177221a1d8c1dc1a5",
+    "members": "ensemble"
+  },
+  "crop_model": {
+    "repo": "ianpan/bone-age-crop",
+    "revision": "43c044ed192d1f952af1ae34f57ab881edd5dd9d"
+  },
+  "clinically_significant_error_months": 12,
+  "bootstrap_iterations": 5000,
+  "degradation": {
+    "noise_sigma": 2.0,
+    "jpeg_quality": 75
+  }
+}

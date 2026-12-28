@@ -1,0 +1,15 @@
+{
+  "bicubic_val_psnr": 32.46879410539513,
+  "before_val_psnr": 33.24359578404621,
+  "after_val_psnr": 36.314010171001705,
+  "iters": 3000,
+  "batch": 16,
+  "lr": 0.0001,
+  "n_train": 2000,
+  "n_val": 100,
+  "folds": [
+    3,
+    4
+  ],
+  "realistic_prob": 0.5
+}
